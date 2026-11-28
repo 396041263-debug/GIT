@@ -1,1 +1,5 @@
-# 本仓库不设置任何忽略规则，目录内所有文件都纳入 Git 跟踪。
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
